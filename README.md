@@ -66,8 +66,11 @@ We ran these with our own money and small amounts. They are not customer activit
 | We withdrew $0.05 with the wallet alone | 147906938 | [0x049b…6b1c](https://robinhoodchain.blockscout.com/tx/0x049bde3bb55368fccdfdb88d162da0a523f2afa9edda24c9118277acdf986b1c) |
 | We turned on the post-quantum second key | 147908282 | [0xc42e…b3ac](https://robinhoodchain.blockscout.com/tx/0xc42edeb4332120d1f7aec4437c34a11bb2848df71c742a118f4bb392e87fb3ac) |
 | We withdrew $0.02 with both keys | 147908556 | [0xa1a1…71a3](https://robinhoodchain.blockscout.com/tx/0xa1a120e411fc5beab57eaa4c47386b68d0f69a0b8efad4441dc9cd6bfdc671a3) |
+| We saved the same $0.20 ceiling again, and the contract recorded the agent’s limit going from $0.10 to $0.20 | 148399925 | [0x55a8…4ff0](https://robinhoodchain.blockscout.com/tx/0x55a8627461e9484cd13e9a3e6682fca69f31ece3ffbf4423cee6b9fb1d4f4ff0) |
 
-A blocked request, a strike pause, a limit increase and the 30-day removal of a lost second key have been tested on a local chain only, not on mainnet.
+We set this agent to need one clean day. The contract writes an increase down the next time the agent asks to pay or the owner saves its ceiling. Here it was the owner saving the same ceiling.
+
+A blocked request, a strike pause and the 30-day removal of a lost second key have been tested on a local chain only, not on mainnet.
 
 ## Run the tests
 
